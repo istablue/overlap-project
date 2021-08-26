@@ -1,4 +1,5 @@
 # Data Structures
+import utils.session
 import numpy  as np
 import pandas as pd
 import geopandas as gpd
